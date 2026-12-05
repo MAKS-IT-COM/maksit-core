@@ -1,5 +1,8 @@
 # MaksIT.Core Library Documentation
 
+[![NuGet](https://img.shields.io/nuget/v/MaksIT.Core)](https://www.nuget.org/packages/MaksIT.Core)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue)](LICENSE.md)
+
 ![Line Coverage](https://img.shields.io/badge/Line%20Coverage-38.5%25-yellow)
 ![Branch Coverage](https://img.shields.io/badge/Branch%20Coverage-28.8%25-yellow)
 ![Method Coverage](https://img.shields.io/badge/Method%20Coverage-37.9%25-yellow)
@@ -77,8 +80,8 @@ The secrets CLI (`MaksIT.Core.Cli`) is **not** published to NuGet. It ships in t
 
 Generates the same secrets the library uses at runtime (JWT signing keys, password pepper, AES-256 keys, TOTP material, COMB GUIDs). It is **not** published to NuGet; the exe ships in the GitHub release zip next to `MaksIT.Core.*.nupkg`.
 
-- **No arguments** — interactive numbered menu.
-- **With commands** — non-interactive flags for scripts and agents. Values go to stdout; errors to stderr; exit `0`/`1`.
+- **No arguments** - interactive numbered menu.
+- **With commands** - non-interactive flags for scripts and agents. Values go to stdout; errors to stderr; exit `0`/`1`.
 
 ### Run
 

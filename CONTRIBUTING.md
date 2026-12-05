@@ -26,7 +26,7 @@ dotnet build MaksIT.Core.slnx
 
 ### Running Tests
 
-Preferred: `utils\Invoke-TestEngine.bat` (DotNetTest → QualityGate → CoverageBadges). Tests run under **Microsoft Testing Platform** (`src/global.json` `test.runner` next to the `.slnx`) with **xunit.v3** and **coverlet.MTP**.
+Preferred: `utils\Invoke-TestEngine.bat` (DotNetTest -> QualityGate -> CoverageBadges). Tests run under **Microsoft Testing Platform** (`src/global.json` `test.runner` next to the `.slnx`) with **xunit.v3** and **coverlet.MTP**.
 
 ```bash
 cd src
@@ -121,8 +121,8 @@ Orchestration lives in **`utils/`** (from [maksit-repoutils](https://git.maks-it
 
 - .NET SDK, PowerShell 7+, Git, GitHub CLI (`gh`)
 - Environment variables (names match logical secrets in `scriptSettings.json`):
-  - **`GitHub`** — GitHub token (`repo` scope)
-  - **`NuGet`** — NuGet.org API key
+  - **`GitHub`** - GitHub token (`repo` scope)
+  - **`NuGet`** - NuGet.org API key
 
 | Entry | Purpose |
 |-------|---------|

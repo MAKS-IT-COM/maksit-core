@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.6.15] - 2026-12-05
+
+### Changed
+
+- Patch release after RepoUtils sync and dependency-update cascade.
+
+
 ## [1.6.14] - 2026-10-27
 
 ### Changed
@@ -25,7 +32,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [1.6.11] - 2026-10-26
 
 ### Changed
-- Updated NuGet dependencies: Microsoft.Extensions.* and System.Threading.RateLimiting 10.0.11 → 10.0.14, Microsoft.AspNetCore.* 2.3.12 → 2.3.13, Microsoft.AspNetCore.Cryptography.KeyDerivation 10.0.11 → 10.0.14, Microsoft.IdentityModel.Tokens and System.IdentityModel.Tokens.Jwt 8.22.0 → 8.23.0, System.Linq.Dynamic.Core 1.7.3 → 1.7.4, System.CommandLine 2.0.11 → 2.0.14, coverlet.MTP 10.0.1 → 10.1.0, xunit.v3 4.0.0 → 4.0.2
+- Updated NuGet dependencies: Microsoft.Extensions.* and System.Threading.RateLimiting 10.0.11 -> 10.0.14, Microsoft.AspNetCore.* 2.3.12 -> 2.3.13, Microsoft.AspNetCore.Cryptography.KeyDerivation 10.0.11 -> 10.0.14, Microsoft.IdentityModel.Tokens and System.IdentityModel.Tokens.Jwt 8.22.0 -> 8.23.0, System.Linq.Dynamic.Core 1.7.3 -> 1.7.4, System.CommandLine 2.0.11 -> 2.0.14, coverlet.MTP 10.0.1 -> 10.1.0, xunit.v3 4.0.0 -> 4.0.2
 - Synced RepoUtils utils and pointed CONTRIBUTING at the maksit-repoutils Origin URL
 
 ## [1.6.10] - 2026-08-21
@@ -41,13 +48,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [1.6.9] - 2026-08-14
 
 ### Changed
-- Updated NuGet dependencies: Microsoft.Extensions.* and System.Threading.RateLimiting 10.0.9 → 10.0.11, Microsoft.AspNetCore.* 2.3.11 → 2.3.12, Microsoft.IdentityModel.Tokens and System.IdentityModel.Tokens.Jwt 8.19.1 → 8.22.0, System.Linq.Dynamic.Core 1.7.2 → 1.7.3, Microsoft.NET.Test.Sdk 18.7.0 → 18.9.0
+- Updated NuGet dependencies: Microsoft.Extensions.* and System.Threading.RateLimiting 10.0.9 -> 10.0.11, Microsoft.AspNetCore.* 2.3.11 -> 2.3.12, Microsoft.IdentityModel.Tokens and System.IdentityModel.Tokens.Jwt 8.19.1 -> 8.22.0, System.Linq.Dynamic.Core 1.7.2 -> 1.7.3, Microsoft.NET.Test.Sdk 18.7.0 -> 18.9.0
 - Synced RepoUtils: fail-fast external commands (`ThrowOnError`), exact plugin success checks (avoid polluted PowerShell return arrays), discovered plugin group loading, and removed `Update-RepoUtils` (local-copy sync only)
 
 ## [1.6.8] - 2026-06-27
 
 ### Changed
-- Updated NuGet dependencies: Microsoft.Extensions.* and System.Threading.RateLimiting 10.0.8 → 10.0.9, Microsoft.AspNetCore.* 2.3.10 → 2.3.11, Microsoft.IdentityModel.Tokens and System.IdentityModel.Tokens.Jwt 8.19.x → 8.19.1, Microsoft.NET.Test.Sdk 18.6.0 → 18.7.0
+- Updated NuGet dependencies: Microsoft.Extensions.* and System.Threading.RateLimiting 10.0.8 -> 10.0.9, Microsoft.AspNetCore.* 2.3.10 -> 2.3.11, Microsoft.IdentityModel.Tokens and System.IdentityModel.Tokens.Jwt 8.19.x -> 8.19.1, Microsoft.NET.Test.Sdk 18.6.0 -> 18.7.0
 
 ## [1.6.7] - 2026-06-02
 
@@ -130,4 +137,5 @@ Template for new releases:
 ### Security
 - Security improvements
 -->
+
 
