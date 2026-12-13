@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.6.19] - 2026-12-13
+
+### Changed
+
+- Pin Microsoft.Bcl.Cryptography 10.0.16 (GHSA-jhxf-6qff-p2jg); bump IdentityModel and Microsoft.Extensions packages on the net10 line.
+
+
 ## [1.6.18] - 2026-12-09
 
 ### Changed
@@ -158,6 +165,7 @@ Template for new releases:
 ### Security
 - Security improvements
 -->
+
 
 
 
